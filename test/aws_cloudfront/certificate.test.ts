@@ -74,10 +74,10 @@ describe('Certificate', () => {
       stack = new cdk.Stack(undefined, undefined, { env: { region: 'us-east-1' } });
     });
 
-    test('keyAlgorithm is prime256v1 by default', () => {
+    test('keyAlgorithm is secp384r1 by default', () => {
       new ais.cloudfront.Certificate(stack, 'Certificate', { domainName: 'www.example.com' });
       Template.fromStack(stack).hasResourceProperties('AWS::CertificateManager::Certificate', {
-        KeyAlgorithm: 'EC_prime256v1',
+        KeyAlgorithm: 'EC_secp384r1',
       });
     });
 

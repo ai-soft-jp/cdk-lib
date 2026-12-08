@@ -34,7 +34,7 @@ export interface CertificateProps {
   readonly certificateName?: string;
   /**
    * Specifies the algorithm of the public and private key pair that your certificate uses to encrypt data.
-   * @default KeyAlgorithm.EC_PRIME256V1
+   * @default KeyAlgorithm.EC_SECP384R1
    */
   readonly keyAlgorithm?: acm.KeyAlgorithm;
   /**
@@ -71,7 +71,7 @@ export class Certificate extends Construct implements acm.ICertificateRef {
         ? acm.CertificateValidation.fromDnsMultiZone(props.zones)
         : acm.CertificateValidation.fromDns(props.zone),
       certificateName: props.certificateName ?? this.node.path,
-      keyAlgorithm: props.keyAlgorithm ?? acm.KeyAlgorithm.EC_PRIME256V1,
+      keyAlgorithm: props.keyAlgorithm ?? acm.KeyAlgorithm.EC_SECP384R1,
     });
     certificate.applyRemovalPolicy(props.removalPolicy ?? cdk.RemovalPolicy.RETAIN_ON_UPDATE_OR_DELETE);
     cdk.CrossStackReferences.of(certificate).produce(props.crossStackReferehceStrength ?? cdk.ReferenceStrength.WEAK);
