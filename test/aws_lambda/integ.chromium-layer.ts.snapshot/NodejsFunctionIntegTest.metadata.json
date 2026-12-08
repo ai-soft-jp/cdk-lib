@@ -1,4 +1,10 @@
 {
+  "/NodejsFunctionIntegTest": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "NodejsFunctionIntegTest.template.json"
+    }
+  ],
   "/NodejsFunctionIntegTest/ChromiumLayer": [
     {
       "type": "aws:cdk:analytics:construct",

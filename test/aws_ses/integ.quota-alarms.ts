@@ -13,7 +13,7 @@ cdk.Validations.of(app).acknowledge({ id: 'CloudFormation-Validate::F0001', reas
 const topic = new sns.Topic(stack, 'Topic');
 const func = new lambda.Function(stack, 'Func', {
   code: lambda.Code.fromInline('export const handler = async () => 0'),
-  runtime: lambda.Runtime.NODEJS_24_X,
+  runtime: lambda.Runtime.NODEJS_26_X,
   handler: 'index.handler',
 });
 const alarms = new ais.ses.QuotaAlarms(stack, 'QuotaAlarms');

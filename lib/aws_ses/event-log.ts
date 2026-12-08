@@ -44,7 +44,7 @@ export class EventLog extends Construct {
       description: 'SES event logger handler',
       code: lambda.Code.fromAsset(path.resolve(__dirname, 'functions/event-log')),
       architecture: lambda.Architecture.ARM_64,
-      runtime: lambda.Runtime.NODEJS_24_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       handler: 'index.handler',
       loggingFormat: lambda.LoggingFormat.JSON,
       systemLogLevelV2: lambda.SystemLogLevel.WARN,

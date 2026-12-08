@@ -15,16 +15,16 @@
         }
       }
     },
-    "55dfa381b98fea34d74caeb9b9894a2b807f5de63c6c8fd91496396ee76cda24": {
+    "d26183b56aaaf4c564e6853e6a0b6f2509c05dfaf2007734aaabf3a72cbf3504": {
       "displayName": "QuotaAlarmsIntegTest Template",
       "source": {
         "path": "QuotaAlarmsIntegTest.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-4772d976": {
+        "current_account-current_region-0e311ec6": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "55dfa381b98fea34d74caeb9b9894a2b807f5de63c6c8fd91496396ee76cda24.json",
+          "objectKey": "d26183b56aaaf4c564e6853e6a0b6f2509c05dfaf2007734aaabf3a72cbf3504.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

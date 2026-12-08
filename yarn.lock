@@ -46,7 +46,7 @@ __metadata:
     typescript-7: "npm:typescript@^7.0.2"
   peerDependencies:
     "@sparticuz/chromium": ">=137.0.0"
-    aws-cdk-lib: ^2.260.0
+    aws-cdk-lib: ^2.277.0
     constructs: ^10.6.0
     esbuild: ">=0.28.1"
   peerDependenciesMeta:

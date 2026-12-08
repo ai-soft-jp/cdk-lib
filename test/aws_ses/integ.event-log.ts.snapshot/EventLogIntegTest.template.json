@@ -103,7 +103,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "f490ba032136ad8176055ec8a624af4fe469997aaaf7c1124b889c71b789c848.zip"
+     "S3Key": "aeba79a4d6a7a24903de3832f16938996386555f206f84ed3fd8b057c7f06578.zip"
     },
     "Description": "SES event logger handler",
     "Handler": "index.handler",
@@ -117,7 +117,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs24.x"
+    "Runtime": "nodejs26.x"
    },
    "DependsOn": [
     "EventLogLogHandlerServiceRole1FE452F2"

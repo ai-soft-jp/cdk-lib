@@ -21,7 +21,7 @@ export class NodejsFunction extends nodejs.NodejsFunction {
   constructor(scope: Construct, id: string, { bundling, ...props }: nodejs.NodejsFunctionProps) {
     super(scope, id, {
       architecture: lambda.Architecture.ARM_64,
-      runtime: lambda.Runtime.NODEJS_24_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       loggingFormat: lambda.LoggingFormat.JSON,
       bundling: {
         charset: nodejs.Charset.UTF8,

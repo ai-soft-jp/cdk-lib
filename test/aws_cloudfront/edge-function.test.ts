@@ -27,7 +27,7 @@ describe('EdgeFunction', () => {
       });
       Template.fromStack(stack).hasResourceProperties('AWS::Lambda::Function', {
         Architectures: ['x86_64'],
-        Runtime: 'nodejs24.x',
+        Runtime: 'nodejs26.x',
         Handler: 'index.handler',
         Environment: Match.absent(),
       });
@@ -75,7 +75,7 @@ describe('EdgeFunction', () => {
       });
       Template.fromStack(edgeStack).hasResourceProperties('AWS::Lambda::Function', {
         Architectures: ['x86_64'],
-        Runtime: 'nodejs24.x',
+        Runtime: 'nodejs26.x',
         Handler: 'index.handler',
         Environment: Match.absent(),
       });

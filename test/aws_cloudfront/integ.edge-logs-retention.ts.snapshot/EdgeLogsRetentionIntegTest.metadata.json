@@ -1,4 +1,10 @@
 {
+  "/EdgeLogsRetentionIntegTest": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "EdgeLogsRetentionIntegTest.template.json"
+    }
+  ],
   "/EdgeLogsRetentionIntegTest/SchedulerRoleForTarget-f0100d": [
     {
       "type": "aws:cdk:analytics:construct",

@@ -62,7 +62,7 @@ export class ChromiumLayer extends lambda.LayerVersion {
       layerVersionName: `${cdk.Stack.of(scope).stackName}-ChromeLayer-${arch}`,
       description: `@sparticuz/chromium v${version} (${arch.name})`,
       compatibleArchitectures: [arch],
-      compatibleRuntimes: [lambda.Runtime.NODEJS_22_X, lambda.Runtime.NODEJS_24_X],
+      compatibleRuntimes: [lambda.Runtime.NODEJS_22_X, lambda.Runtime.NODEJS_24_X, lambda.Runtime.NODEJS_26_X],
       code: lambda.Code.fromCustomCommand(assetPath, ['curl', '-f', '-L', url, '-z', assetPath, '-o', assetPath]),
     });
 

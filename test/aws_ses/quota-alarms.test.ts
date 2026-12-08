@@ -76,7 +76,7 @@ describe('QuotaAlarms', () => {
   test('builds handler environment', () => {
     const func = new lambda.Function(stack, 'Func', {
       code: lambda.Code.fromInline('export const handler = async () => {}'),
-      runtime: lambda.Runtime.NODEJS_24_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       handler: 'index.handler',
     });
     const topic = new sns.Topic(stack, 'Topic');

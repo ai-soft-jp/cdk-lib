@@ -79,7 +79,7 @@ class EdgeFunctionBody extends Construct {
     const handler = new NodejsFunction(this, 'Handler', {
       ...props,
       bundling,
-      runtime: lambda.Runtime.NODEJS_24_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       architecture: lambda.Architecture.X86_64,
       currentVersionOptions: { removalPolicy: cdk.RemovalPolicy.RETAIN_ON_UPDATE_OR_DELETE },
       role,
@@ -115,7 +115,7 @@ class CleanupEdgeFunctions extends Construct {
       handler: 'index.handler',
       timeout: cdk.Duration.seconds(30),
       architecture: lambda.Architecture.ARM_64,
-      runtime: lambda.Runtime.NODEJS_24_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       loggingFormat: lambda.LoggingFormat.TEXT,
     });
     handler.addToRolePolicy(

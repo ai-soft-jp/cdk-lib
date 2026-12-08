@@ -8,7 +8,8 @@
     ],
     "CompatibleRuntimes": [
      "nodejs22.x",
-     "nodejs24.x"
+     "nodejs24.x",
+     "nodejs26.x"
     ],
     "Content": {
      "S3Bucket": {
@@ -28,7 +29,8 @@
     ],
     "CompatibleRuntimes": [
      "nodejs22.x",
-     "nodejs24.x"
+     "nodejs24.x",
+     "nodejs26.x"
     ],
     "Content": {
      "S3Bucket": {
@@ -93,7 +95,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs24.x",
+    "Runtime": "nodejs26.x",
     "Timeout": 30
    },
    "DependsOn": [
@@ -172,7 +174,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs24.x",
+    "Runtime": "nodejs26.x",
     "Timeout": 30
    },
    "DependsOn": [

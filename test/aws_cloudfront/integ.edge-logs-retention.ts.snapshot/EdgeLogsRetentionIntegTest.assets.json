@@ -1,5 +1,5 @@
 {
-  "version": "54.0.0",
+  "version": "55.0.0",
   "files": {
     "36196476cddc5a60191a151dc7fdc72f7b0dc7f0bd9e5433a5f65ddc6b82bda1": {
       "displayName": "EdgeLogsRetention/Handler/Code",
@@ -15,16 +15,16 @@
         }
       }
     },
-    "0cf0e1091bccff4b6a796a06cc0f6bed517ee7d0325aeddd1444afe82869dee5": {
+    "68860b04e2cdb83a85e3fa9bf54b7d6cd7dd5506275797044f9ca42d3798d6fb": {
       "displayName": "EdgeLogsRetentionIntegTest Template",
       "source": {
         "path": "EdgeLogsRetentionIntegTest.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-f1fe821f": {
+        "current_account-current_region-b572ae06": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "0cf0e1091bccff4b6a796a06cc0f6bed517ee7d0325aeddd1444afe82869dee5.json",
+          "objectKey": "68860b04e2cdb83a85e3fa9bf54b7d6cd7dd5506275797044f9ca42d3798d6fb.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

@@ -1,4 +1,10 @@
 {
+  "/EventLogIntegTest": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "EventLogIntegTest.template.json"
+    }
+  ],
   "/EventLogIntegTest/ConfigurationSet": [
     {
       "type": "aws:cdk:analytics:construct",

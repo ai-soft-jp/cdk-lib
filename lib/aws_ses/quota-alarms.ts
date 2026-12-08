@@ -76,6 +76,7 @@ export class QuotaAlarms extends Construct {
 
     const handler = new lambda.Function(this, 'ServiceQuotaRuleEventHandler', {
       code: lambda.Code.fromAsset(path.resolve(__dirname, 'functions/quota-alarms-handler')),
+      // TODO: nodejs26.x runtime does not include @aws/durable-execution-sdk-js
       runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
       handler: 'index.handler',

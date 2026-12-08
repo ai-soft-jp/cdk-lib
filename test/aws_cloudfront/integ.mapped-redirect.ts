@@ -25,7 +25,7 @@ const func302 = new ais.cloudfront.MappedRedirect(stack, 'Redirect302', {
 const fetcher = new lambda.Function(stack, 'Fetcher', {
   code: lambda.Code.fromAsset(path.resolve(__dirname, 'function/redirect-fetch')),
   handler: 'index.handler',
-  runtime: lambda.Runtime.NODEJS_24_X,
+  runtime: lambda.Runtime.NODEJS_26_X,
   architecture: lambda.Architecture.ARM_64,
   timeout: cdk.Duration.seconds(10),
 });

@@ -21,7 +21,7 @@ export class EdgeLogsRetention extends Construct {
       handler: 'index.handler',
       timeout: cdk.Duration.minutes(1),
       architecture: lambda.Architecture.ARM_64,
-      runtime: lambda.Runtime.NODEJS_24_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       loggingFormat: lambda.LoggingFormat.TEXT,
     });
     handler.addToRolePolicy(

@@ -41,7 +41,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "0bf399cea9b6dc9d6dffd4801768b07d9b108d9acec260f90975d864ecac89cf.zip"
+     "S3Key": "6fa3548f3b17b224c8e87f208cd704497b49a84d139fe341b1cab5be7b72d5ec.zip"
     },
     "Environment": {
      "Variables": {
@@ -58,7 +58,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs24.x"
+    "Runtime": "nodejs26.x"
    },
    "DependsOn": [
     "NodejsFunctionServiceRole92FAD13F"

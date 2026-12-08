@@ -1,0 +1,32 @@
+{
+  "version": "55.0.0",
+  "title": "Validation Report",
+  "pluginReports": [
+    {
+      "pluginName": "CloudFormation Validate",
+      "pluginVersion": "1.17.1",
+      "conclusion": "success",
+      "violations": [],
+      "suppressedViolations": [
+        {
+          "ruleName": "F0001",
+          "description": "Resources: Resources section must exist and be non-empty",
+          "severity": "error",
+          "ruleMetadata": {
+            "category": "Structure"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "integ-test/DefaultTest/DeployAssert",
+              "constructFqn": "aws-cdk-lib.Stack",
+              "libraryVersion": "2.278.0"
+            }
+          ],
+          "acknowledgedId": "CloudFormation-Validate::F0001",
+          "reason": "no assertions",
+          "acknowledgedStackTrace": "    ...Validations.acknowledge in aws-cdk-lib...\n    at <anonymous> (/home/tietew/projects/ai-soft/cdk-lib/test/aws_ses/integ.event-log.ts:8:25)\n    ...node internals, ts-node, ts-node..."
+        }
+      ]
+    }
+  ]
+}

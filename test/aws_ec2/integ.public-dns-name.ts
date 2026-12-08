@@ -49,7 +49,7 @@ const fetcher = new lambda.Function(stack, 'Fetcher', {
   `),
   handler: 'index.handler',
   architecture: lambda.Architecture.ARM_64,
-  runtime: lambda.Runtime.NODEJS_24_X,
+  runtime: lambda.Runtime.NODEJS_26_X,
   vpc: vpcLambda,
   vpcSubnets: { subnetType: ec2.SubnetType.PRIVATE_WITH_EGRESS },
   securityGroups: [fetcherSG],

@@ -15,7 +15,7 @@ describe('NodejsFunction', () => {
     });
     Template.fromStack(stack).hasResourceProperties('AWS::Lambda::Function', {
       Architectures: ['arm64'],
-      Runtime: 'nodejs24.x',
+      Runtime: 'nodejs26.x',
       Handler: 'index.handler',
       Environment: { Variables: { NODE_OPTIONS: '--enable-source-maps' } },
       LoggingConfig: { LogFormat: 'JSON' },

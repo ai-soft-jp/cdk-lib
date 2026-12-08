@@ -1,30 +1,30 @@
 {
-  "version": "54.0.0",
+  "version": "55.0.0",
   "files": {
-    "f490ba032136ad8176055ec8a624af4fe469997aaaf7c1124b889c71b789c848": {
+    "aeba79a4d6a7a24903de3832f16938996386555f206f84ed3fd8b057c7f06578": {
       "displayName": "EventLog/LogHandler/Code",
       "source": {
-        "path": "asset.f490ba032136ad8176055ec8a624af4fe469997aaaf7c1124b889c71b789c848",
+        "path": "asset.aeba79a4d6a7a24903de3832f16938996386555f206f84ed3fd8b057c7f06578",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-575507bd": {
+        "current_account-current_region-6924ef13": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "f490ba032136ad8176055ec8a624af4fe469997aaaf7c1124b889c71b789c848.zip",
+          "objectKey": "aeba79a4d6a7a24903de3832f16938996386555f206f84ed3fd8b057c7f06578.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
     },
-    "d7d2fabcf6c0dfab621057ad2a5e1d4ff47f4c50f45e24b51a1583c658a61e30": {
+    "ab02b54b6a6de3019655c282555bcba5f3a300b8fb672a1ef166a870515a9ff2": {
       "displayName": "EventLogIntegTest Template",
       "source": {
         "path": "EventLogIntegTest.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-b234743f": {
+        "current_account-current_region-b6953772": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "d7d2fabcf6c0dfab621057ad2a5e1d4ff47f4c50f45e24b51a1583c658a61e30.json",
+          "objectKey": "ab02b54b6a6de3019655c282555bcba5f3a300b8fb672a1ef166a870515a9ff2.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
